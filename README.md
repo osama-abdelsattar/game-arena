@@ -15,11 +15,3 @@ GameArena is a modern, responsive front-end landing page designed specifically f
 * **CSS3:** Custom styling, variables, and typography integration.
 * **Bootstrap v5:** Core framework for grid systems and responsive utilities.
 * **Font Awesome:** Scalable vector icons for clean visual cues.
-
-## 📦 Installation & Setup
-
-To get a local copy up and running, follow these simple steps:
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/GameArena.git](https://github.com/your-username/GameArena.git)
